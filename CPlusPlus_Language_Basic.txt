@@ -1,6 +1,10 @@
 C++ compile command: g++ -std=c++11 Letter_Combination_Of_Phone_Number.cpp -o a 
 C++ run command: ./a
 
+For sorting use:
+    stable_sort(meetings.begin(),meetings.end(),
+                    [](const vector<int>& a, const vector<int>& b) { return a[0] < b[0]; });
+
 vector<vector<int> > v(n,vector<int>(m,0));
 v.push_back() O(1)
 v.pop_back()  O(1)
@@ -92,7 +96,15 @@ pq.pop()      O(logn)
 pq.size()     O(1)
 
 priority_queue<int, vector<int>, greater<int> > pq;  // Min heap
-
+priority_queue<int, vector<int>, compare > pq;       // Heap with custom comparator
+struct compare {
+    bool operator()(const pair<int,string> &a, const pair<int,string> &b) const {
+        if(a.first==b.first) {
+            return a.second<b.second;   // Max heap by second element
+        }
+        return a.first>b.first;  // Min heap by first element
+    }
+};
 
 class TreeNode {
     public:

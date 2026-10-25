@@ -3,8 +3,12 @@
 => 1_D_DP: 1. Climbing_Stairs
 
 => 2D_Grid_DP: 1. Unique_Paths
+               2. Maximum_Profit_In_Job_Scheduling
+               3. Burst_Balloons
 
 => Unbounded_Knapsack: 1. Coin_Change
+
+=> String_DP: 1. Word_Break
 
 
 ################################### Array #############################
@@ -12,8 +16,18 @@
 => Two_Pointers: 1. 3_Sum
 
 => BASIC: 1. Next_Permutation
+          2. Shuffle_The_Array
 
 => Prefix_Sum: 1. Subarray_Sum_Equal_k
+               2. Contiguous_Array
+
+=> Intervals: 1. Car_Pooling
+              2. Two_Best_Non_Overlapping_Events
+              3. Maximum_Number_of_Events_That_Can_Be_Attended
+
+=> K_Way_Merge: 1. Kth_Smallest_Element_In_Sorted_Matrix
+
+=> Sliding_Window_Dynamic_Size: 1. Longest_Substring_With_Atleast_K_Repeating_Characters
 
 
 ############################### Hash_Tables ##############################
@@ -25,6 +39,7 @@
 ################################### Stacks #################################
 
 => BASIC: 1. Basic_Calculator_2
+          2. Remove_Duplicate_Letters
 
 
 ################################# Heaps ###################################
@@ -41,3 +56,26 @@
 
 => BASIC: 1. Random_Pick_With_Weight
           2. Median_Of_Two_Sorted_Arrays
+          3. Search_2D_Matrix_2
+
+
+############################### Math_Geometry ##############################
+
+=> BASIC: 1. Find_The_Duplicate_Number
+
+
+################################### Queues #################################
+
+=> Monotonic_Queue: 1. Longest_Continues_Array_With_Absolute_Diff_Less_Equal_Limit
+
+
+################################# Graph ################################
+
+=> Breadth_First_Search: 1. Bus_Routes
+
+=> Union_Find: 1. Accounts_Merge
+
+
+############################## Data_Structure_Design ########################
+
+=> BASIC: 1. Max_Stack
