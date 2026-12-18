@@ -14,20 +14,26 @@
 
 => Sliding_Window_Dynamic_Size: 1. Longest_repeating_Character_replacement
                                 2. Longest_Substring_With_Atleast_K_Repeating_Characters
+                                3. Subarrays_With_K_Different_Integers
 
 => Sliding_Window_Fixed_Size: 1. Find_All_Anagrams_In_A_String
 
 => Two_Pointers: 1. 3_Sum
                  2. Backspace_String_Compare
+                 3. Trapping_Rain_Water
 
 => Intervals: 1. Car_Pooling
               2. Two_Best_Non_Overlapping_Events
               3. Maximum_Number_of_Events_That_Can_Be_Attended
 
 => K_Way_Merge: 1. Kth_Smallest_Element_In_Sorted_Matrix
+                2. Merge_K_Sorted_Lists
+                3. Find_K_Pairs_With_Smallest_Sum
 
 
 ############################## Backtracking ##########################
+
+=> BASIC: 1. Permutations_2
 
 
 ############################ Binary_BST_Tree #########################
@@ -60,10 +66,16 @@
 => 2D_Grid_DP: 1. Unique_Paths
                2. Maximum_Profit_In_Job_Scheduling
                3. Burst_Balloons
+               4. Longest_Increasing_Path_In_Matrix
             
 => String_DP: 1. Word_Break
 
 => Unbounded_Knapsack: 1. Coin_Change
+
+=> Longest_Increasing_Subsequence: 1. Longest_Increasing_Subsequence
+                                   2. Russian_Doll_Envelopes
+
+=> O_1_Knapsack: 1. Target_Sum
 
 
 ################################# Graph ################################
@@ -75,6 +87,7 @@
 => Depth_First_Search: 1. Word_Search
 
 => Shortest_Path: 1. Network_Delay_Time
+                  2. Path_With_Minimum_Effort
 
 => Topological_Sort: 1. Course_Schedule_2
                      2. Course_Schedule_4
@@ -104,6 +117,7 @@
 ############################### Linked_List ###############################
 
 => BASIC: 1. Intersection_Of_Two_Linked_Lists
+          2. Delete_Node_In_A_Linked_List
 
 => Fast_And_Slow_Pointers: 1. Happy_Number
                            2. Linked_List_Cycle_2
@@ -118,6 +132,8 @@
 
 => Monotonic_Queue: 1. Longest_Continues_Array_With_Absolute_Diff_Less_Equal_Limit
 
+=> BASIC: Reveal_Cards_In_Increasing_Order
+
 
 ################################### Sorting ################################
 
@@ -129,9 +145,12 @@
 => BASIC: 1. Basic_Calculator_2
           2. Validate_Stack_Sequence
           3. Remove_Duplicate_Letters
+          4. Longest_Valid_Parentheses
 
 => Monotonic_Stack: 1. 132_Pattern
                     2. Next_Greater_Element_1
+                    3. Shortest_Unsorted_Continuous_Subarray
+                    4. Maximum_Width_Ramp
 
 
 ################################### Strings #################################
